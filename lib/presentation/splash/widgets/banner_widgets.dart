@@ -6,7 +6,7 @@ class NationalBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(top: 70),
+      padding: const EdgeInsets.only(top: 40),
       child: Image.asset("assets/images/ksa_logo.png"),
     );
   }

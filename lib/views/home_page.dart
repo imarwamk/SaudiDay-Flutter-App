@@ -15,16 +15,15 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       body: ImageBg(child: 
       SingleChildScrollView(
-        child: Expanded(child: 
-        Column(
+        child: Column(
           children: [
             NationalBanner(),
             CardWidgets(),
-            SizedBox(height: 50),
+            SizedBox(height: 20),
             LeaderQuotes(),
             ChooseMode(),
           ],
-        )),
+        ),
       )),
     );
   }

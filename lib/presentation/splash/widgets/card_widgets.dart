@@ -9,6 +9,7 @@ class CardWidgets extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
       children: [
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 30),
@@ -24,7 +25,7 @@ class CardWidgets extends StatelessWidget {
                 padding: const EdgeInsets.all(10),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(30),
-                  child: Image.asset("assets/item_img/Group 55 (1).png", width: 160,height: 160,)),
+                  child: Image.asset("assets/item_img/Group 55 (1).png", width: 130,height: 130,)),
               ),
                 ),
           ),
@@ -43,7 +44,7 @@ class CardWidgets extends StatelessWidget {
                 padding: const EdgeInsets.all(10),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(30),
-                  child: Image.asset("assets/item_img/icons8-achievements-64 2.png", width: 160,height: 160,)),
+                  child: Image.asset("assets/item_img/icons8-achievements-64 2.png", width: 130,height: 130,)),
               ),
                 ),
           ),

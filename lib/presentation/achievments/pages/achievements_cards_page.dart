@@ -86,7 +86,7 @@ class _AchievementsCardsPageState extends State<AchievementsCardsPage> {
           textAlign: TextAlign.center,
           style: const TextStyle(
             color: Colors.white,
-            fontSize: 30,
+            fontSize: 25,
             fontWeight: FontWeight.bold,
             shadows: [Shadow(blurRadius: 6, color: Colors.black87, offset: Offset(4, -4))],
           ),
@@ -112,7 +112,7 @@ class _AchievementsCardsPageState extends State<AchievementsCardsPage> {
         child: Center(
           child: Text(
             description,
-            style: const TextStyle(color: Colors.white70, fontSize: 25),
+            style: const TextStyle(color: Colors.white70, fontSize: 20),
             textAlign: TextAlign.center,
           ),
         ),
